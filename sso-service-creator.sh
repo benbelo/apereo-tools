@@ -1,4 +1,6 @@
 #!/bin/bash
+# This is human-slop, coded by hand before AI
+# Please do not use
 
 read -p "Enter hostname: " hostname
 read -p "Enter service description: " description
